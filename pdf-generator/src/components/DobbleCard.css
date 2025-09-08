@@ -1,0 +1,29 @@
+.dobble-card-container {
+  background-color: #faeee0;
+  border: #e94b3f dashed 1px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100%;
+  width: 8.8cm;
+  height: 8.8cm;
+
+  .card-container {
+    position: absolute;
+    width: 5.4cm;
+    height: 5.4cm;
+    border-radius: 100%;
+
+    .icon-container {
+      position: absolute;
+      aspect-ratio: 1;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+    }
+  }
+}

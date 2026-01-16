@@ -13,38 +13,12 @@
   }
 
   .blankSpace {
-    height: 0.825cm;
+    height: 0cm;
   }
 
   .back {
     width: 10.5cm;
     height: 29.7cm;
-  }
-
-  .stripes {
-    background: linear-gradient(0deg, #b6ace4 50%, #dbdfbc 50%);
-    background-size: 40px 40px;
-    background-repeat: repeat;
-  }
-
-  .squares {
-    background: conic-gradient(
-      #faeee0 0.25turn,
-      #ffc1c6 0.25turn 0.5turn,
-      #faeee0 0.5turn 0.75turn,
-      #ffc1c6 0.75turn
-    );
-    background-size: 40px 40px;
-  }
-
-  .angles {
-    background: linear-gradient(135deg, #ffd97e 25%, transparent 25%),
-      linear-gradient(225deg, #ffd97e 25%, transparent 25%),
-      linear-gradient(45deg, #ffd97e 25%, transparent 25%),
-      linear-gradient(315deg, #ffd97e 25%, #faeee0 25%);
-    background-position: 20px 0, 20px 0, 0 0, 0 0;
-    background-size: 40px 40px;
-    background-repeat: repeat;
   }
 }
 

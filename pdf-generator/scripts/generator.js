@@ -1,6 +1,6 @@
 import icons from "./data/icons.json" assert { type: "json" };
 
-function generateIds() {
+function generateCardsIds() {
   const differenceSet = [0, 1, 3, 13, 32, 36, 43, 52];
 
   const cardsIds = [];
@@ -10,17 +10,10 @@ function generateIds() {
 
   for (let i = 0; i < 57; i++) {
     for (let j = 0; j < 8; j++) {
-      let index = differenceSet[j] + i;
-
-      if (index > 56) {
-        index = index - 57;
-      }
-
-      cardsIds[index].push(i + 1);
+      let cardId = (differenceSet[j] + i) % 57;
+      cardsIds[i].push(cardId);
     }
   }
-
-  console.log("KARTE: ", cardsIds);
 
   return cardsIds;
 }
@@ -46,11 +39,7 @@ function mapIcons() {
     deck.push([...finalCard]);
   }
 
-  console.log("KARTE SA URLOVIMA: ", deck);
-
   return deck;
 }
 
 mapIcons();
-
-export default mapIcons;
